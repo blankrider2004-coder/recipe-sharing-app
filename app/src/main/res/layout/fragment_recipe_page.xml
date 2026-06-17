@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <View
+            android:id="@+id/picture_wrapper"
+            android:layout_width="@id/recipe_image"
+            android:layout_height="@id/recipe_image"
+            android:background="@color/orange"
+
+            android:layout_marginEnd="-7dp"
+            android:layout_marginStart="-7dp"
+            android:layout_marginTop="-7dp"
+            android:layout_marginBottom="-7dp"
+            app:layout_constraintStart_toStartOf="@id/recipe_image"
+            app:layout_constraintEnd_toEndOf="@id/recipe_name"
+            app:layout_constraintTop_toTopOf="@id/recipe_image"
+            app:layout_constraintBottom_toBottomOf="@id/new_review_button"/>
+
+        <ImageView
+            android:id="@+id/recipe_image"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+
+            android:src="@drawable/basic_food"
+            android:contentDescription="@string/image_contextDesc"
+
+            android:layout_marginTop="70dp"
+            android:layout_marginStart="25dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+
+        <TextView
+            android:id="@+id/recipe_name"
+            android:layout_width="200dp"
+            android:layout_height="145dp"
+
+            android:text="Name Here"
+            android:textSize="30sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:gravity="center"
+
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="25dp"
+            app:layout_constraintStart_toEndOf="@id/recipe_image"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/recipe_image" />
+
+
+        <TextView
+            android:id="@+id/recipe_instruction"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+
+            android:text="this is the text for the instruction"
+            android:textStyle="normal"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="25dp"
+            android:layout_marginEnd="25dp"
+            app:layout_constraintTop_toBottomOf="@id/Instruction_description"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+
+        <ImageView
+            android:id="@+id/rating_ic"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:contentDescription="@string/rating_ic_contextDesc"
+            android:src="@drawable/ic_star"
+            android:visibility="invisible"
+
+            android:layout_marginTop="10dp"
+
+            app:layout_constraintTop_toBottomOf="@id/recipe_image"
+            app:layout_constraintStart_toStartOf="@id/recipe_image" />
+
+        <TextView
+            android:id="@+id/rating_score"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            style="?android:attr/ratingBarStyleSmall"
+
+            android:text="4.2"
+            android:textSize="30sp"
+            android:textColor="@color/black"
+            android:visibility="invisible"
+
+            android:layout_marginStart="10dp"
+            app:layout_constraintStart_toEndOf="@id/rating_ic"
+            app:layout_constraintTop_toTopOf="@id/rating_ic" />
+
+        <RatingBar
+            android:id="@+id/Recipe_rating_bar"
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:numStars="5"
+            android:progressTint="@color/gold"
+            android:stepSize=".1"
+            android:rating="4"
+            android:isIndicator="true"
+
+            android:layout_marginTop="7dp"
+            android:layout_marginStart="0dp"
+            app:layout_constraintTop_toBottomOf="@id/recipe_image"
+            app:layout_constraintStart_toStartOf="@id/recipe_image" />
+
+
+
+
+
+
+        <Button
+            android:id="@+id/new_review_button"
+            android:layout_width="90dp"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/blue"
+
+            android:text="@string/rate_recipe_button"
+            android:textSize="15sp"
+
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="80dp"
+            android:layout_marginEnd="0dp"
+            app:layout_constraintTop_toBottomOf="@id/recipe_name"
+            app:layout_constraintStart_toStartOf="@id/recipe_name"
+            app:layout_constraintEnd_toEndOf="@id/recipe_name" />
+
+
+        <TextView
+            android:id="@+id/Instruction_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:text="@string/recipe_desc"
+            android:textColor="@color/black"
+            android:textSize="25sp"
+            android:textStyle="bold"
+
+            android:layout_marginTop="15dp"
+            app:layout_constraintStart_toStartOf="@id/recipe_image"
+            app:layout_constraintTop_toBottomOf="@id/picture_wrapper" />
+
+        <View
+            android:id="@+id/instruction_ingre_divis"
+            android:layout_width="0dp"
+            android:layout_height="5dp"
+            android:background="@color/orange"
+
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="-3dp"
+            android:layout_marginStart="-3dp"
+            app:layout_constraintTop_toBottomOf="@id/recipe_instruction"
+            app:layout_constraintEnd_toEndOf="@id/recipe_name"
+            app:layout_constraintStart_toStartOf="@id/recipe_image" />
+
+        <TextView
+            android:id="@+id/ingredient_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:text="@string/recipe_ingredients"
+            android:textColor="@color/black"
+            android:textSize="25sp"
+            android:textStyle="bold"
+
+            android:layout_marginTop="15dp"
+            app:layout_constraintStart_toStartOf="@id/recipe_image"
+            app:layout_constraintTop_toBottomOf="@id/instruction_ingre_divis" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/ingredientRecyclerView_recipePage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/ingredient_text"
+            app:layout_constraintStart_toStartOf="@id/ingredient_text" />
+
+
+        <View
+            android:id="@+id/allerIngreDivis"
+            android:layout_width="0dp"
+            android:layout_height="5dp"
+            android:background="@color/orange"
+
+            android:layout_marginTop="15dp"
+            app:layout_constraintStart_toStartOf="@id/picture_wrapper"
+            app:layout_constraintEnd_toEndOf="@id/picture_wrapper"
+            app:layout_constraintTop_toBottomOf="@id/ingredientRecyclerView_recipePage" />
+
+        <TextView
+            android:id="@+id/allergen_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:text="@string/recipe_allergens"
+            android:textColor="@color/black"
+            android:textSize="25sp"
+            android:textStyle="bold"
+
+            android:layout_marginTop="15dp"
+            app:layout_constraintStart_toStartOf="@id/recipe_image"
+            app:layout_constraintTop_toBottomOf="@id/allerIngreDivis" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/allergenRecyclerveiw"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/allergen_text"
+            app:layout_constraintStart_toStartOf="@id/allergen_text" />
+
+        <Button
+            android:id="@+id/edit_recipe_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/blue"
+
+            android:text="EDIT"
+            android:textSize="20sp"
+            android:textStyle="bold"
+
+            android:layout_marginTop="25dp"
+            android:layout_marginStart="25dp"
+            android:layout_marginEnd="25dp"
+            app:layout_constraintTop_toBottomOf="@id/allergenRecyclerveiw"
+            app:layout_constraintEnd_toStartOf="@id/delete_recipe_button"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <Button
+            android:id="@+id/delete_recipe_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/blue"
+
+            android:text="DELETE"
+            android:textStyle="bold"
+            android:textSize="20sp"
+
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="25dp"
+            app:layout_constraintStart_toEndOf="@id/edit_recipe_button"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/edit_recipe_button" />
+
+        <View
+            android:id="@+id/ReviewDivisor"
+            android:layout_width="0dp"
+            android:layout_height="5dp"
+            android:background="@color/orange"
+
+            android:layout_marginTop="15dp"
+            app:layout_constraintTop_toBottomOf="@id/delete_recipe_button"
+            app:layout_constraintStart_toStartOf="@id/recipe_image"
+            app:layout_constraintEnd_toEndOf="@id/recipe_name"/>
+
+        <TextView
+            android:id="@+id/Review_Text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:text="Reviews"
+            android:textSize="30sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+
+            android:layout_marginTop="15dp"
+            app:layout_constraintTop_toBottomOf="@id/ReviewDivisor"
+            app:layout_constraintStart_toStartOf="@id/recipe_image" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/ReviewRecycler"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            android:layout_marginTop="15dp"
+            app:layout_constraintTop_toBottomOf="@id/Review_Text"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</ScrollView>

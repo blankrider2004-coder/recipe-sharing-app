@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:focusable="true"
+    android:clickable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="@color/orange"
+    app:cardElevation="6dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="8dp">
+
+        <TextView
+            android:id="@+id/notificationTitle"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+
+            android:text="placeholder"
+            android:textSize="25dp"
+            android:textColor="@color/white"
+
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="0dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/NotificationTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:textColor="@color/white"
+            android:text="12-12-12||19:45"
+            android:textSize="16sp"
+
+            android:layout_marginTop="0dp"
+            app:layout_constraintTop_toBottomOf="@id/notificationTitle"
+            app:layout_constraintStart_toStartOf="@id/notificationTitle" />
+
+
+
+
+        <View
+            android:id="@+id/notificationDivis"
+            android:layout_width="0dp"
+            android:layout_height="5dp"
+            android:backgroundTint="@color/blue"
+            android:background="@color/blue"
+
+            android:layout_marginTop="0dp"
+            app:layout_constraintTop_toBottomOf="@id/NotificationTime"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/notificationDesc"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+
+            android:textColor="@color/white"
+            android:text="Placeholder"
+            android:textSize="20sp"
+            android:gravity="start"
+
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/notificationDivis"
+            app:layout_constraintStart_toStartOf="@id/notificationTitle" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

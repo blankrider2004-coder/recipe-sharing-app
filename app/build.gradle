@@ -1,0 +1,70 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace    'com.example.a3090_project'
+    compileSdk   36
+
+    defaultConfig {
+        applicationId    'com.example.a3090_project'
+        minSdk   24
+        targetSdk   36
+        versionCode   1
+        versionName    '1.0 '
+
+        testInstrumentationRunner    'androidx.test.runner.AndroidJUnitRunner'
+    }
+
+    buildTypes {
+        debug{
+            testCoverageEnabled true
+        }
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility   JavaVersion.VERSION_11
+        targetCompatibility   JavaVersion.VERSION_11
+    }
+    buildFeatures {
+        viewBinding   true
+    }
+}
+
+dependencies {
+
+    implementation (libs.appcompat)
+    implementation (libs.material)
+    implementation (libs.constraintlayout)
+    implementation (libs.lifecycle.livedata.ktx)
+    implementation (libs.lifecycle.viewmodel.ktx)
+    implementation (libs.navigation.fragment)
+    implementation (libs.navigation.ui)
+    implementation (libs.cardview)
+    implementation (libs.recyclerview)
+    implementation (libs.volley)
+    implementation (libs.gson)
+    implementation (libs.localbroadcastmanager)
+    implementation (libs.java.websocket)
+    //implementation files('C:\\Users\\chazu\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\android.jar')
+
+    implementation libs.espresso.contrib
+    testImplementation (libs.junit)
+    //androidTestImplementation (libs.ext.junit)
+    androidTestImplementation (libs.espresso.core)
+
+
+    // for Android
+
+    androidTestImplementation 'com.android.support.test:rules:1.0.2'
+    androidTestImplementation 'com.android.support.test:runner:1.0.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+
+    androidTestImplementation 'androidx.test.espresso:espresso-intents:3.4.0'
+
+}

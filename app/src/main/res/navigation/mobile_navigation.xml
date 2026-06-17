@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_login">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.a3090_project.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home">
+        <argument
+            android:name="USER_JSON"
+            android:defaultValue="@null"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.example.a3090_project.ui.gallery.UserPageFragment"
+        android:label="@string/menu_gallery"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.example.a3090_project.ui.slideshow.SlideshowFragment"
+        android:label="@string/menu_slideshow"
+        tools:layout="@layout/fragment_slideshow" />
+    <fragment
+        android:id="@+id/nav_login"
+        android:name="com.example.a3090_project.ui.login.LoginFragment"
+        android:label="@string/menu_login"
+        tools:layout="@layout/login_page"/>
+    <fragment
+        android:id="@+id/nav_singup"
+        android:name="com.example.a3090_project.ui.login.Signup"
+        android:label="@string/menu_signup"
+        tools:layout="@layout/signup_page" />
+
+    <fragment
+        android:id="@+id/nav_new_recipe"
+        android:name="com.example.a3090_project.ui.recipe.NewRecipeFragment"
+        android:label="@string/menu_new_recipe"
+        tools:layout="@layout/fragment_new_recipe" />
+
+    <fragment
+        android:id="@+id/nav_recipe"
+        android:name="com.example.a3090_project.ui.recipe.RecipeFragment"
+        android:label="@string/menu_recipe"
+        tools:layout="@layout/fragment_recipe_page" />
+    <fragment
+        android:id="@+id/nav_logout"
+        android:name="com.example.a3090_project.ui.login.logout"
+        android:label="Logout"
+        tools:layout="@layout/fragment_logout" />
+
+    <fragment
+        android:id="@+id/nav_editUser"
+        android:name="com.example.a3090_project.ui.gallery.EditUserFragment"
+        android:label="@string/edit"
+        tools:layout="@layout/fragment_user_edit" />
+
+    <fragment
+        android:id="@+id/nav_editMeal"
+        android:name="com.example.a3090_project.ui.recipe.EditRecipeFragment"
+        android:label="Edit Recipe"
+        tools:layout="@layout/fragment_edit_recipe" />
+
+    <fragment
+        android:id="@+id/nav_chatroom"
+        android:name="com.example.a3090_project.ui.chatroom.ChatroomFragment"
+        android:label="Chatroom"
+        tools:layout="@layout/fragment_chatroom" />
+
+    <fragment
+        android:id="@+id/nav_notification"
+        android:name="com.example.a3090_project.ui.notification.NotificationFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notifications" />
+
+    <fragment
+        android:id="@+id/nav_rooms"
+        android:name="com.example.a3090_project.ui.chatroom.RoomFragment"
+        android:label="Chat Rooms"
+        tools:layout="@layout/fragment_rooms" />
+
+
+</navigation>

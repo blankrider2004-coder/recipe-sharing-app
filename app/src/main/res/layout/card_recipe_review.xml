@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="@color/orange"
+    app:cardElevation="6dp">
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="8dp">
+
+
+    <TextView
+        android:id="@+id/ReviewUserId"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+
+        android:text="placeholder "
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:textStyle="bold"
+
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+    <TextView
+        android:id="@+id/ReviewContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:text="placeholder text "
+
+        android:layout_marginTop="15dp"
+        app:layout_constraintTop_toBottomOf="@id/ReviewUserId"
+        app:layout_constraintStart_toStartOf="@id/ReviewUserId" />
+
+
+
+    <RatingBar
+        android:id="@+id/ReviewRating"
+        style="?android:attr/ratingBarStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="invisible"
+        android:progressTint="@color/gold"
+        android:numStars="5"
+        android:stepSize="0.5"
+        android:rating="5"
+
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="7dp"
+        app:layout_constraintTop_toTopOf="@id/ReviewUserId"
+        app:layout_constraintStart_toEndOf="@id/ReviewUserId" />
+
+    <Button
+        android:id="@+id/modDeleteReview"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="invisible"
+
+        android:text="delete"
+
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

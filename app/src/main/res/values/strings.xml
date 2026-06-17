@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">3090_project</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="popular_recipe_home">Popular</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Profile</string>
+    <string name="menu_slideshow">Search</string>
+    <string name="menu_login">Login</string>
+    <string name="menu_signup">Signup</string>
+    <string name="recipe_name">Recipe Name</string>
+    <string name="recipe_desc">Recipe Instructions</string>
+    <string name="recipe_ingredients">Recipe Ingredients</string>
+    <string name="menu_new_recipe">New Recipe</string>
+    <string name="send_recipe_button">Post Recipe</string>
+    <string name="isVeg_switch">Is this recipe Vegetarian?</string>
+    <string name="recipe_allergens">Recipe Allergens</string>
+    <string name="menu_recipe">Recipe</string>
+    <string name="rate_recipe_button">Rate Recipe</string>
+    <string name="rating_ic_contextDesc">star image for rating</string>
+    <string name="image_contextDesc">recipe context</string>
+    <string name="recipe">Recipes</string>
+    <string name="edit">Edit User</string>
+    <string name="delete_user">Delete User</string>
+    <string name="delete_recipe">Delete Recipe</string>
+    <string name="username">UserName</string>
+    <string name="editUserName">Edit UserName</string>
+    <string name="editPassword">Edit Password</string>
+    <string name="password">Password</string>
+    <string name="menu_editUser">Edit User</string>
+    <string-array name="sort_options">
+        <item>No Sorting</item>
+        <item>Sort by Rating (High → Low)</item>
+        <item>Sort by Rating (Low → High)</item>
+    </string-array>
+    <string name="recommended_title">Recommended</string>
+
+</resources>
