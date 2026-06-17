@@ -97,12 +97,6 @@ Team Project
 
 This repository contains work completed as part of a collaborative software engineering project.
 
-Team Members
-* Gagan Narikadamalli
-* Charles Zulk
-* Jonah Gruebel
-* Akash Gojoru
-
 My Contributions
 
 * Developed and tested Android application features
